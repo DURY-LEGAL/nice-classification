@@ -1,0 +1,24 @@
+{
+  "name": "nice-classification",
+  "version": "0.1.0",
+  "description": "Nice Classification helper - Trademark class lookup and suggestion. Powered by DURY LEGAL.",
+  "keywords": [
+    "nice-classification",
+    "trademark",
+    "classes",
+    "wipo",
+    "legal-tech",
+    "dury-legal"
+  ],
+  "author": "DURY LEGAL Rechtsanwaelte <info@dury.de> (https://www.dury.de)",
+  "license": "MIT",
+  "homepage": "https://www.dury.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DURY-LEGAL/nice-classification.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Tests coming soon'"
+  }
+}
